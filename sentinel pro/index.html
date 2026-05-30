@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>IoT Sentinel Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside>
+    <h1>Sentinel<span>Pro</span></h1>
+
+    <input id="nome" type="text" placeholder="Nome do sensor">
+
+    <select id="tipo">
+      <option value="TEMPERATURA">Temperatura</option>
+      <option value="PRESSAO">Pressão</option>
+      <option value="UMIDADE">Umidade</option>
+    </select>
+
+    <input id="valor" type="number" placeholder="Valor">
+
+    <button id="btnAdicionar">Adicionar Sensor</button>
+    <button id="btnLimpar" class="danger">Limpar Tudo</button>
+  </aside>
+
+  <main>
+    <h2>Painel de Telemetria Operacional</h2>
+    <p>Temperatura &gt; 50°C | Pressão &gt; 100 Bar | Umidade &lt; 30% ou &gt; 80%</p>
+
+    <section id="cards"></section>
+
+    <h3>Médias operacionais dos sensores</h3>
+    <canvas id="grafico"></canvas>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
